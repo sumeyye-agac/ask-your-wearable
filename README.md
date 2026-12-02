@@ -83,3 +83,8 @@ Not planned for this version:
 - A raw-signal layer: IMU data from a Movesense sensor, with my own human activity
   recognition model as a tool.
 - An on-device version with a small model, to measure what is lost against the API model.
+
+## Licence
+
+The code is released under the [MIT License](LICENSE). The demo data in `data/demo/` keeps its
+own CC BY 4.0 licence; see [Data](#data).
