@@ -75,6 +75,6 @@ The app and `scripts/ask.py` need `ANTHROPIC_API_KEY` in a git-ignored `.env` fi
 
 ## Related work
 
-- [`sumeyye-agac/mcp-har-benchmark`](https://github.com/sumeyye-agac/mcp-har-benchmark): an MCP
-  server over a HAR leaderboard with an ablation on tool descriptions. The tool layer here
-  builds on its findings.
+- [`sumeyye-agac/mcp-dreamcatcher-results`](https://github.com/sumeyye-agac/mcp-dreamcatcher-results): an MCP
+  server over a sleep event classification leaderboard (DreamCatcher earable dataset) with an
+  ablation on tool descriptions. The tool layer here builds on its findings.
